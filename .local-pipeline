@@ -1,0 +1,2 @@
+# The wiki is public: no private repository or product name may reach it.
+python3 "$HOME/repos/maintainability-agent/tools/check_private_names.py" --root .
